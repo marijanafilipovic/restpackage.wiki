@@ -11,11 +11,11 @@ composer require marijana/restpackage
 
 #Add feature to you Laravel app Controller
 
- use Marijana\Restpackage\IRequestManager;
+` use Marijana\Restpackage\IRequestManager;`
      
-public function readData(){
-    $factory = app(IRequestManager::class);
-        $service = $factory->make($modelName);
-        $response = $service->makeRequest($method, $url, $param);
-        return $response;
-}
+`public function readData(){`
+    `$factory = app(IRequestManager::class);`
+        `$service = $factory->make($modelName);`
+        `$response = $service->makeRequest($method, $url, $param);`
+        `return $response;`
+`}`
